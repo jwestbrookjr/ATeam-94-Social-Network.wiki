@@ -1,4 +1,4 @@
 # Project
-[[Link to google docs]]
+[[Milestone 1 Google Doc]]
 # Process
 * [[Git Workflow]]
